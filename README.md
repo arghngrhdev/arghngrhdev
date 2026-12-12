@@ -5,7 +5,7 @@ I build **premium website templates**, **browser games**, and **digital products
 ## 🛍️ ARGH Store
 **25 premium HTML website templates** for restaurants, clinics, salons, coffee shops, real estate, law firms, and more — plus the **ARGH CLUB** membership.
 
-- 🌐 Store: https://arghngrh.pages.dev
+- 🌐 Store: https://bit.ly/arghngrh
 - 🛒 Gumroad: https://arghngrh.gumroad.com
 - 📝 Blog: https://arghngrh.blogspot.com
 
